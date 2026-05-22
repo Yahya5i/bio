@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata Saya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f0f2f5;min-height:100vh;display:flex;justify-content:center;padding:15px}
+.kartu{background:#fff;width:100%;max-width:400px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.1);overflow:hidden;margin:15px 0}
+.header{height:120px;background:linear-gradient(135deg,#667eea,#764ba2);position:relative}
+.foto{width:120px;height:120px;border-radius:50%;border:4px solid #fff;position:absolute;left:50%;bottom:-60px;transform:translateX(-50%);object-fit:cover;background:#eee}
+.konten{padding:75px 20px 25px;text-align:center}
+.nama{font-size:22px;font-weight:700;color:#333;margin-bottom:5px}
+.role{font-size:13px;color:#667eea;font-weight:600;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px;text-align:left}
+.kotak{background:#f8f8f8;padding:12px;border-radius:10px}
+.label{font-size:10px;color:#888;margin-bottom:2px}
+.isi{font-size:12px;color:#333}
+.skill{margin-top:15px;text-align:left}
+.skill h3{font-size:14px;color:#333;text-align:center;margin-bottom:10px}
+.bar{margin-bottom:8px}
+.bar span{font-size:11px;color:#555}
+.prog{width:100%;height:6px;background:#eee;border-radius:10px;margin-top:3px}
+.prog div{height:100%;background:#667eea;border-radius:10px}
+.btn{display:inline-block;margin-top:18px;padding:10px 30px;background:#667eea;color:#fff;text-decoration:none;border-radius:25px;font-size:13px}
+footer{margin-top:20px;font-size:10px;color:#aaa}
+</style>
+</head>
+<body>
+
+<div class="kartu">
+<div class="header">
+<img src="https://ui-avatars.com/api/?name=Anda&background=random&color=fff" class="Foto" alt="profil">
+</div>
+<div class="konten">
+<h1 class="nama">NAMA ANDA</h1>
+<p class="role">PEKERJAAN ANDA</p>
+
+<div class="grid">
+<div class="kotak"><div class="label">TTL</div><div class="isi">Kota, 01 Jan 2000</div></div>
+<div class="kotak"><div class="label">Kelamin</div><div class="isi">Laki-Laki</div></div>
+<div class="kotak"><div class="label">Agama</div><div class="isi">Islam</div></div>
+<div class="kotak"><div class="label">Status</div><div class="isi">Belum Nikah</div></div>
+<div class="kotak"><div class="label">Alamat</div><div class="isi">Alamat Anda</div></div>
+<div class="kotak"><div class="label">HP/WA</div><div class="isi">+628123456789</div></div>
+</div>
+
+<div class="grid">
+<div class="kotak" style="background:#f0f4ff"><div class="label">SD</div><div class="isi">Nama SD</div></div>
+<div class="kotak" style="background:#f0f4ff"><div class="label">SMA</div><div class="isi">Nama SMA</div></div>
+</div>
+
+<div class="skill">
+<h3>Keahlian</h3>
+<div class="bar"><span>Ms. Office 70%</span><div class="prog"><div style="width:70%"></div></div></div>
+<div class="bar"><span>Desain 80%</span><div class="prog"><div style="width:80%"></div></div></div>
+</div>
+
+<a href="https://wa.me/628123456789" class="btn">Hubungi</a>
+
+<footer>© 2023 Biodata Saya</footer>
+</div>
+</div>
+
+</body>
+</html>
